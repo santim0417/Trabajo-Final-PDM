@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Cliente API Monedas (Chrome)",
+      "request": "launch",
+      "type": "dart",
+      "deviceId": "chrome"
+    },
+    {
+      "name": "Cliente API Monedas (Dispositivo activo)",
+      "request": "launch",
+      "type": "dart"
+    }
+  ]
+}

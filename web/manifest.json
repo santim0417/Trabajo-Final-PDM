@@ -1,0 +1,11 @@
+{
+    "name": "Consulta de Cambios de Moneda",
+    "short_name": "API Monedas",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#FFFFFF",
+    "theme_color": "#673AB7",
+    "description": "Cliente Flutter para la API RESTful de Monedas (IUPB).",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false
+}
